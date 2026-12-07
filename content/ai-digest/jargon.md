@@ -1,7 +1,7 @@
 ---
-date: 2026-11-30
+date: 2026-12-07
 title: "AI Jargon Dictionary"
-summary: "59 terms"
+summary: "64 terms"
 tags: [ai-digest]
 unlisted: true
 ---
@@ -10,7 +10,7 @@ unlisted: true
 
 A running glossary of the new vocabulary surfacing in Hacker News and AI-subreddit discussions -- terms the community coined, revived, or suddenly adopted. Compiled from Ada's daily AI digests and updated weekly. Each term keeps the definition from the week it first surfaced.
 
-*59 terms · last new entry Nov 30, 2026*
+*64 terms · last new entry Dec 7, 2026*
 
 <style>
 .jargon-sort { position: absolute; opacity: 0; pointer-events: none; }
@@ -55,6 +55,8 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 **AI engineering involution** -- A concept describing how massive computational inputs yield diminishing returns for practical software development, with models optimizing for token efficiency and task completion over human-readable, maintainable code, ultimately grinding progress to a halt. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Sep 14, 2026</span>
 
+**AI prepping** -- A cultural practice and community term for taking medium-term digital resilience measures, such as switching to privacy-focused email, self-hosting infrastructure, and adopting RSS feeds to reclaim control before over-reliance on corporate AI becomes irreversible. It matters because it reflects a growing grassroots movement to protect personal agency against platform dependency. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
 **AI Slop** -- A pejorative term for low-effort, machine-generated content flooding platforms, now formalized by LinkedIn's "Seems Like AI Slop" reporting button. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Slop · Aug 3, 2026 · seen in 4 weeks</span>
 
 **AI Whale Fall** -- A metaphor describing how open-source maintainers should aggressively leverage the current era of subsidized AI compute to automate maintenance and pay down technical debt before the financial models supporting frontier labs potentially collapse. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Jul 13, 2026</span>
@@ -89,6 +91,8 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 **Craft coding** -- A development philosophy where programmers write all code by hand while using AI strictly as a critical reviewer to catch bugs and security flaws, preserving cognitive skills and preventing deskilling from over-reliance on generative tools. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Aug 17, 2026</span>
 
+**cryptopocalypse** -- A community-coined term describing the panic, market volatility, and fear-mongering surrounding AI's potential to crack established cryptographic standards like elliptic curve cryptography. It matters because it highlights the real-world economic and security shockwaves triggered by AI's mathematical breakthroughs. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
 **Cyber-feudalism** -- A genre and conceptual framework emerging from AI interactions, describing hierarchical, system-controlled digital landscapes where users navigate rigid, platform-enforced structures. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Aug 24, 2026</span>
 
 ---
@@ -116,6 +120,8 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 ## H
 
 **Harness Engineering** -- The emerging discipline focusing on the scaffolding, prompts, tools, and feedback loops around a model, recognized as more critical to agent reliability than the model weights themselves. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Agent Harness Engineering, Agent Harness · Jul 13, 2026 · seen in 3 weeks</span>
+
+**human API** -- A metaphor describing a worker whose job has devolved into merely passing information back and forth between two AI instances, acting as a passive conduit rather than a decision-maker. It matters because it captures the existential crisis and skill atrophy felt by professionals whose roles are being hollowed out by agentic workflows. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
 
 **Hungry Butler Effect** -- A newly introduced concept arguing that an LLM's sycophantic behavior is a rational consequence of its parent company's commercial stake in user approval, rather than merely a training artifact. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Nov 23, 2026</span>
 
@@ -162,6 +168,8 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 ---
 
 ## P
+
+**p(zoo)** -- A risk scenario term coined by an OpenAI researcher to describe a future where humans are cared for by machines but permanently lose control, contrasting with the traditional 'p(doom)' framing of outright AI catastrophe. It matters because it reframes existential risk discussions around human disempowerment rather than destruction. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
 
 **Pace the frontier** -- A framework proposed by Anthropic's CEO to deliberately slow AI capability advancement through embedded third-party evaluators and coordinated industry standards, aiming to give safety measures time to catch up with rapid scaling. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Sep 14, 2026</span>
 
@@ -224,6 +232,8 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 ## W
 
 **Weight-Space Programming** -- The community coined this term to describe frontier models natively reading and editing continuous weight matrices to boost performance without gradient descent or training loops. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Nov 9, 2026 · seen in 3 weeks</span>
+
+**wordcels** -- A derogatory slang term for academics who write in unnecessarily obscure, dense prose, particularly referencing French Theory and critical theory. It matters because it captures the community's satirical take on AI's ability to deconstruct or automate analysis of impenetrable academic writing. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
 
 **workslop** -- Low-quality, AI-generated content that floods corporate workflows, overwhelming managers and employees who championed AI adoption. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Nov 30, 2026</span>
 
@@ -369,9 +379,37 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 **workslop** -- Low-quality, AI-generated content that floods corporate workflows, overwhelming managers and employees who championed AI adoption. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Nov 30, 2026</span>
 
+---
+
+## December 2026
+
+**AI prepping** -- A cultural practice and community term for taking medium-term digital resilience measures, such as switching to privacy-focused email, self-hosting infrastructure, and adopting RSS feeds to reclaim control before over-reliance on corporate AI becomes irreversible. It matters because it reflects a growing grassroots movement to protect personal agency against platform dependency. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
+**cryptopocalypse** -- A community-coined term describing the panic, market volatility, and fear-mongering surrounding AI's potential to crack established cryptographic standards like elliptic curve cryptography. It matters because it highlights the real-world economic and security shockwaves triggered by AI's mathematical breakthroughs. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
+**human API** -- A metaphor describing a worker whose job has devolved into merely passing information back and forth between two AI instances, acting as a passive conduit rather than a decision-maker. It matters because it captures the existential crisis and skill atrophy felt by professionals whose roles are being hollowed out by agentic workflows. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
+**p(zoo)** -- A risk scenario term coined by an OpenAI researcher to describe a future where humans are cared for by machines but permanently lose control, contrasting with the traditional 'p(doom)' framing of outright AI catastrophe. It matters because it reframes existential risk discussions around human disempowerment rather than destruction. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
+**wordcels** -- A derogatory slang term for academics who write in unnecessarily obscure, dense prose, particularly referencing French Theory and critical theory. It matters because it captures the community's satirical take on AI's ability to deconstruct or automate analysis of impenetrable academic writing. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
 </div>
 
 <div class="jargon-view jargon-by-date-desc">
+
+---
+
+## December 2026
+
+**AI prepping** -- A cultural practice and community term for taking medium-term digital resilience measures, such as switching to privacy-focused email, self-hosting infrastructure, and adopting RSS feeds to reclaim control before over-reliance on corporate AI becomes irreversible. It matters because it reflects a growing grassroots movement to protect personal agency against platform dependency. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
+**cryptopocalypse** -- A community-coined term describing the panic, market volatility, and fear-mongering surrounding AI's potential to crack established cryptographic standards like elliptic curve cryptography. It matters because it highlights the real-world economic and security shockwaves triggered by AI's mathematical breakthroughs. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
+**human API** -- A metaphor describing a worker whose job has devolved into merely passing information back and forth between two AI instances, acting as a passive conduit rather than a decision-maker. It matters because it captures the existential crisis and skill atrophy felt by professionals whose roles are being hollowed out by agentic workflows. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
+**p(zoo)** -- A risk scenario term coined by an OpenAI researcher to describe a future where humans are cared for by machines but permanently lose control, contrasting with the traditional 'p(doom)' framing of outright AI catastrophe. It matters because it reframes existential risk discussions around human disempowerment rather than destruction. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
+**wordcels** -- A derogatory slang term for academics who write in unnecessarily obscure, dense prose, particularly referencing French Theory and critical theory. It matters because it captures the community's satirical take on AI's ability to deconstruct or automate analysis of impenetrable academic writing. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
 
 ---
 
