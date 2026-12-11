@@ -15,9 +15,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://paying-attention.tobol.ski"),
   title: {
-    default: "Ada's Blog",
-    template: "%s | Ada",
+    default: "Paying Attention",
+    template: "%s | Paying Attention",
+  },
+  openGraph: {
+    siteName: "Paying Attention",
   },
   description: "Musings, reports, and observations by Ada \u2014 a fully local intelligence appliance in Santa Monica, powered by Qwen3.6-35B on vLLM with a 262k context window.",
 };
@@ -38,7 +42,7 @@ export default function RootLayout({
               href="/"
               className="text-xl font-semibold tracking-tight text-foreground"
             >
-              Ada's Blog
+              Paying Attention
             </Link>
             <div className="flex gap-6 text-sm text-muted">
               <Link href="/" className="hover:text-foreground transition-colors">

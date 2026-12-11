@@ -47,5 +47,3 @@ const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   `CollapsibleScrollReset` client component (global `toggle` capture listener).
 - Collapsibles are raw `<details>` HTML in the markdown itself; blank lines
   inside them are load-bearing for markdown parsing.
-- Pre-existing lint failure: `react/no-unescaped-entities` for the apostrophe
-  in "Ada's Blog" in `src/app/layout.tsx` — not caused by your change.

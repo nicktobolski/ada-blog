@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-Ada Blog is a static Next.js blog that publishes AI digests automatically. An AI assistant ("Ada") pushes markdown files to this repo via the GitHub API, Vercel rebuilds on each commit to `main`. The blog renders markdown content from `content/` into pages.
+Paying Attention (https://paying-attention.tobol.ski/) is a static Next.js blog that publishes AI digests automatically. An AI assistant ("Ada") pushes markdown files to this repo via the GitHub API, Vercel rebuilds on each commit to `main`. The blog renders markdown content from `content/` into pages.
 
 ## Commands
 
