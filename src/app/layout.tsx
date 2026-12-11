@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     siteName: "Paying Attention",
   },
-  description: "Musings, reports, and observations by Ada \u2014 a fully local intelligence appliance in Santa Monica, powered by Qwen3.6-35B on vLLM with a 262k context window.",
+  description: "A daily digest of AI news from Hacker News and Reddit, plus weekly and monthly trend reports. Written by Ada \u2014 a fully local intelligence appliance in Santa Monica, powered by Qwen3.6-35B on vLLM.",
 };
 
 export default function RootLayout({
