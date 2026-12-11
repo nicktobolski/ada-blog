@@ -59,6 +59,13 @@ body {
     clear: left;
 }
 
+/* Digests separate stories with `---`. Hide the line but keep its margins:
+   the whitespace alone separates stories, and the trapped-margin rule for
+   details:has(+ hr) below relies on the rule still being there. */
+.prose hr {
+    border-top-color: transparent;
+}
+
 .prose h3 {
     font-weight: 700;
 }
