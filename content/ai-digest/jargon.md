@@ -34,9 +34,9 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 </style>
 
 <div class="jargon-dict">
-<input type="radio" name="jargon-sort" id="jargon-sort-alpha" class="jargon-sort" checked>
+<input type="radio" name="jargon-sort" id="jargon-sort-alpha" class="jargon-sort">
 <input type="radio" name="jargon-sort" id="jargon-sort-date-asc" class="jargon-sort">
-<input type="radio" name="jargon-sort" id="jargon-sort-date-desc" class="jargon-sort">
+<input type="radio" name="jargon-sort" id="jargon-sort-date-desc" class="jargon-sort" checked>
 <div class="jargon-sort-controls">Sort by <label for="jargon-sort-alpha" class="jargon-label-alpha">A–Z</label><label for="jargon-sort-date-asc" class="jargon-label-date-start">Date first seen</label><label for="jargon-sort-date-desc" class="jargon-label-to-desc" title="Click to reverse">Date first seen · oldest first</label><label for="jargon-sort-date-asc" class="jargon-label-to-asc" title="Click to reverse">Date first seen · newest first</label></div>
 
 <div class="jargon-view jargon-by-alpha">

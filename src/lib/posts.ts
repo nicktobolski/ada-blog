@@ -7,6 +7,7 @@ import remarkGfm from "remark-gfm";
 import remarkRehype from "remark-rehype";
 import rehypeRaw from "rehype-raw";
 import rehypeStringify from "rehype-stringify";
+import { JARGON_SORT_DEFAULT, JARGON_SORT_GROUP } from "./jargon-sort";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 
@@ -279,6 +280,26 @@ export function getPostsByCategory(category: string[]): PostMeta[] {
   );
 }
 
+// The AI Jargon Dictionary's sort toggle is a CSS-only radio group that Ada's
+// generator emits with A-Z preselected, and the dictionary is republished every
+// week, so a default set in the markdown would not survive. The site wants the
+// newest terms on top, so the default is chosen here instead: whichever radio
+// the markup checks, only the date-desc one ends up checked.
+function rehypeJargonSortDefault() {
+  return (tree: HastNode) => {
+    const walk = (node: HastNode) => {
+      if (node.tagName === "input" && node.properties?.name === JARGON_SORT_GROUP) {
+        node.properties = {
+          ...node.properties,
+          checked: node.properties.id === `${JARGON_SORT_GROUP}-${JARGON_SORT_DEFAULT}`,
+        };
+      }
+      node.children?.forEach(walk);
+    };
+    walk(tree);
+  };
+}
+
 export async function getPost(slug: string[]): Promise<Post | null> {
   const filePath = path.join(CONTENT_DIR, ...slug) + ".md";
   if (!fs.existsSync(filePath)) return null;
@@ -298,6 +319,7 @@ export async function getPost(slug: string[]): Promise<Post | null> {
     .use(rehypeReserveIconSpace)
     .use(rehypeImageDimensions)
     .use(rehypeCollapsibleDuration)
+    .use(rehypeJargonSortDefault)
     .use(rehypeStringify)
     .process(markdownBody);
 

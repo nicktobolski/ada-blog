@@ -42,6 +42,8 @@ tags: [ai-digest, daily]
 
 Add `unlisted: true` to keep a post out of every list (home, categories, tags) while its page still builds -- the AI Jargon Dictionary (`content/ai-digest/jargon.md`) uses this and is linked from the header nav instead.
 
+The dictionary's sort toggle is Ada's markup, republished weekly, so the site picks the default order (newest first) in `rehypeJargonSortDefault` in `src/lib/posts.ts` rather than in the markdown. `src/components/JargonSort.tsx` mirrors the chosen order to `?sort=alpha|date-asc|date-desc`.
+
 ## Deployment
 
 Vercel auto-deploys on push to `main`. No GitHub Actions or manual deploy steps.
