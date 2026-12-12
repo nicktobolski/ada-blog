@@ -819,6 +819,10 @@
   "w": 1600,
   "h": 844
  },
+ "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/datacenter-1024x683.jpg": {
+  "w": 1024,
+  "h": 683
+ },
  "https://d3qe71uytubmmx.cloudfront.net/original/2X/8/8bfe64fc593eb7baba8df149ebba4457c16ca1f9.png": {
   "w": 192,
   "h": 192
@@ -1177,6 +1181,10 @@
   "w": 1200,
   "h": 800
  },
+ "https://external-preview.redd.it/9dlxnjaBMVMtKyZGdTvgTEBEXMZKsv1g_Zg9jlzTuZ0.png?auto=webp&s=c5355a5ff3c1277a0d52943c77f88771ca883fb8": {
+  "w": 1200,
+  "h": 630
+ },
  "https://external-preview.redd.it/9fmdL6gdmsjOdB6UY7emlcOL0XZRVb5T-hLkkVtx8fY.jpeg?auto=webp&s=1d4f89af87dc62037279a3b340223dfa97acd070": {
   "w": 2000,
   "h": 1125
@@ -1388,6 +1396,10 @@
  "https://external-preview.redd.it/KfN6eTUA58UkYW-Uto3cWl8KZR8kRcIAOT7-M41yCnc.png?auto=webp&s=61231449d8be8eafd9ad4f4ea5679f145fbbef84": {
   "dead": true,
   "status": 404
+ },
+ "https://external-preview.redd.it/KnjuGIXRPAvJbHP94KmTFGCHMbj9BQFfSn7Q9RTfPPA.png?auto=webp&s=7902652092c6e0de88c7ad51f53352544aefb574": {
+  "w": 1200,
+  "h": 630
  },
  "https://external-preview.redd.it/KzCGs7zy_7vp-J5nGXnJju0xv_pJqeN8vU7uscmPBcA.jpeg?auto=webp&s=54c536b18da25c7f6814c77b9f72c53a7b743afd": {
   "w": 1920,
@@ -1796,6 +1808,10 @@
   "dead": true,
   "status": 403
  },
+ "https://external-preview.redd.it/OrB677cOeiWwHtEl7RE7sQR8udIdQaF14SH7GGv-nN4.png?auto=webp&s=0b53c1607a90b3a4a5bf921107d00457ab61379a": {
+  "w": 1200,
+  "h": 630
+ },
  "https://external-preview.redd.it/PAXfAYLlAxYTNaDTlwfjK5jep1zOTR8IIUMIbth8ToI.jpeg?auto=webp&s=96de6deb4632b3026c16ad963526262df3712940": {
   "w": 1600,
   "h": 900
@@ -2187,6 +2203,10 @@
   "w": 1600,
   "h": 900
  },
+ "https://external-preview.redd.it/_keiGRJV19PcgWaptlerb65NwVHI8VgIlniNh0zDDDA.jpeg?auto=webp&s=22fef1e149347824bfb7baaad79f9aede2067175": {
+  "w": 1600,
+  "h": 900
+ },
  "https://external-preview.redd.it/_kkA9e3HsY86n32m9EWFK0WWBV1w2YUI5BkS68vNpPU.png?auto=webp&s=ce419255a5cb609cfeeb95ca6839ea2041a56c4": {
   "dead": true,
   "status": 403
@@ -2242,6 +2262,10 @@
  "https://external-preview.redd.it/afgcFZzZn8anE9_a2wCMiRiEij7c-9ucUMAEudgnpeo.png?auto=webp&s=0d70cefc2ebd826b6beb49faf2f2190a77d657ef": {
   "w": 1600,
   "h": 900
+ },
+ "https://external-preview.redd.it/ajJ6aTV5MWhiMTdpMVzHDz-hzbVNsav7FNET8rM1exvrQJFFAmgDOP16PR_z.png?format=pjpg&auto=webp&s=1fa4dcca741f249c866de9896b816154021a509a": {
+  "w": 1080,
+  "h": 1080
  },
  "https://external-preview.redd.it/ajU5OHA3Z3p2MTRpMcCgXWjLdCAy4uh955iTmTLu1R_1XmOZfpBu_7IcpW0w.png?format=pjpg&auto=webp&s=3d9db94be8ec8fcf025d519d682e752f3b3b9465": {
   "w": 1920,
@@ -2420,6 +2444,14 @@
   "h": 720
  },
  "https://external-preview.redd.it/bmZvZW83MjZvNXlnMYV_-a5pttazDGhYrFAmJZc-P7qKh6lb2ZlsSCvjxPpy.png?format=pjpg&auto=webp&s=82a51cf2cb4fa5ef41f0ab3c7e863d12675fe56e": {
+  "w": 720,
+  "h": 405
+ },
+ "https://external-preview.redd.it/bnN0YTlmdGFsejZpMSA7gf68iNTV10ur6pKq791H8U3LiyFTta3gWdeM-eLY.png?format=pjpg&auto=webp&s=967211fc61e3374900ad3e7f618b0de4a72303f5": {
+  "w": 720,
+  "h": 405
+ },
+ "https://external-preview.redd.it/bnZyenIxMTNjdzZpMd_p0I7l4ZtbckDs1vTlx2BnZ3HFRLx-4JW2QLgmll1e.png?format=pjpg&auto=webp&s=5c322c41d8cacc295534001d1e4f1b46042b74b3": {
   "w": 720,
   "h": 405
  },
@@ -2698,6 +2730,10 @@
   "w": 720,
   "h": 405
  },
+ "https://external-preview.redd.it/eHMwMTgwNWVmMDdpMcD2HLnt20XTFD_1s5osGPQJq5oDYtz-faYN88wTlz1E.png?format=pjpg&auto=webp&s=3585b4f5b569d9f9a8236c204389730f65a3a3c4": {
+  "w": 1280,
+  "h": 720
+ },
  "https://external-preview.redd.it/eHp2NHVmbzA3ZXJoMVbsotEFYFzHUfwHlfPArts0mbbllCMKYJjr5sAoDp74.png?format=pjpg&auto=webp&s=eca34162a3c60c9436b4b5a1e3b7a30ad52bc842": {
   "w": 1920,
   "h": 1080
@@ -2773,6 +2809,10 @@
  "https://external-preview.redd.it/enY3NHNpeTZqbmRoMVWTyK646ChOvYSXMX5-7OsxhiKp6qYI3q-u2UWQnt8U.png?format=pjpg&auto=webp&s=ea5871726078c03b4475288de18beb74345c3fcb": {
   "w": 720,
   "h": 1280
+ },
+ "https://external-preview.redd.it/enl6bThtYndmMjdpMdycdb62OU-_LvKtpaZoNpD4Y2elVzF0M59MrCge7zkw.png?format=pjpg&auto=webp&s=e8838ba9f90b8f0834ae33d17e0c72bf0afde9d6": {
+  "w": 1920,
+  "h": 1080
  },
  "https://external-preview.redd.it/eqZnyanF_YFlVsVs42BNWNapHMnIl4fb7Ah5C4Rf6As.png?auto=webp&s=79ac677cbc2000bbd6e1a42b0dbf3d687a15010a": {
   "w": 1200,
@@ -4812,6 +4852,10 @@
   "w": 400,
   "h": 400
  },
+ "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg": {
+  "w": 400,
+  "h": 400
+ },
  "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg": {
   "w": 400,
   "h": 400
@@ -5059,6 +5103,10 @@
  "https://preview.redd.it/24eq2543jtsh1.png?auto=webp&s=bd40ee271e1d0e68a9d692c1cfcd8544ca1fe824": {
   "w": 1045,
   "h": 619
+ },
+ "https://preview.redd.it/24kajn2mkz6i1.jpeg?width=1080&format=pjpg&auto=webp&s=7c45df4b637bf1c2044e7b2287366385499635d5": {
+  "w": 1080,
+  "h": 2516
  },
  "https://preview.redd.it/27ka8ati7wvg1.png?auto=webp&s=5335289f3809b39a5c25629cd41f71dc9239da21": {
   "w": 1200,
@@ -5932,6 +5980,10 @@
   "w": 960,
   "h": 1215
  },
+ "https://preview.redd.it/al2lr6r56x6i1.jpeg?auto=webp&s=7bbe03c81f41bf43000dc3b6553caea668349f96": {
+  "w": 808,
+  "h": 1168
+ },
  "https://preview.redd.it/amfwbxmf1nyh1.jpeg?auto=webp&s=70fb745e5c32f8f00d75673e4d382293097b1e10": {
   "w": 1184,
   "h": 3584
@@ -6307,6 +6359,10 @@
  "https://preview.redd.it/e6a6fr64ggdh1.jpeg?auto=webp&s=c4e143b10d4543a80bef092dbfed83689cdc0330": {
   "w": 2592,
   "h": 1964
+ },
+ "https://preview.redd.it/e6vk0jx7ks6i1.png?auto=webp&s=0cbb4acb4bb4cba5cd3b79636cd21b55937892ba": {
+  "w": 1254,
+  "h": 1254
  },
  "https://preview.redd.it/e7bwzl2899ah1.png": {
   "dead": true,
@@ -6792,6 +6848,10 @@
   "w": 960,
   "h": 741
  },
+ "https://preview.redd.it/j50veeab607i1.jpeg?width=729&format=pjpg&auto=webp&s=c518d3ded010546cecc9a8f4bf23c7f5f810c5c0": {
+  "w": 729,
+  "h": 1200
+ },
  "https://preview.redd.it/j5nlhihq9dfh1.png?auto=webp&s=48c68cf4d9e18d45568862abd206369c56e66cea": {
   "w": 1326,
   "h": 1320
@@ -6995,6 +7055,10 @@
  "https://preview.redd.it/lgcbanlieasg1.png?width=140&height=140&crop=1:1,smart&auto=webp&s=77a907c3191843e42a45c34fa591bfa07bf7fb9a": {
   "w": 140,
   "h": 140
+ },
+ "https://preview.redd.it/lggdjfoyl07i1.png?auto=webp&s=36aca075d6482d56d40f04ed8d37a6fa53417459": {
+  "w": 1534,
+  "h": 1440
  },
  "https://preview.redd.it/lh1wlzoi5hyg1.jpeg?auto=webp&s=3d8d742fdc2acdd828eed77eaec767f5ee047e47": {
   "w": 2200,
@@ -9593,6 +9657,10 @@
  "https://www.dailygrail.com/wp-content/uploads/2024/03/What-is-AI-1.jpg": {
   "w": 1800,
   "h": 1009
+ },
+ "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png": {
+  "w": 1963,
+  "h": 1028
  },
  "https://www.databricks.com/sites/default/files/2026-07/pareto-cropped-1.png": {
   "w": 1156,

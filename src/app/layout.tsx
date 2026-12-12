@@ -45,15 +45,6 @@ export default function RootLayout({
               Paying Attention
             </Link>
             <div className="flex gap-6 text-sm text-muted">
-              <Link href="/" className="hover:text-foreground transition-colors">
-                All Posts
-              </Link>
-              <Link
-                href="/posts/ai-digest"
-                className="hover:text-foreground transition-colors"
-              >
-                AI Digest
-              </Link>
               <Link
                 href="/posts/ai-digest/jargon"
                 className="hover:text-foreground transition-colors"
