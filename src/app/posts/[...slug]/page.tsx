@@ -7,10 +7,11 @@ import {
   getPostsByCategory,
   isCategory,
 } from "@/lib/posts";
-import { formatDate } from "@/lib/format";
+import { formatDate, generatedInstant } from "@/lib/format";
 import PostList from "@/components/PostList";
 import CollapsibleScrollReset from "@/components/CollapsibleScrollReset";
 import JargonSort from "@/components/JargonSort";
+import LocalTime from "@/components/LocalTime";
 
 interface Params {
   slug: string[];
@@ -64,13 +65,18 @@ function CategoryPage({ slug }: { slug: string[] }) {
 async function PostPage({ slug }: { slug: string[] }) {
   const post = await getPost(slug);
   if (!post) notFound();
+  const generatedAt = generatedInstant(post.date, post.generated);
 
   return (
     <article>
       <header className="mb-8 border-b border-border pb-6">
         <div className="flex items-baseline gap-2 text-sm text-muted tabular-nums">
           <time>{formatDate(post.date)}</time>
-          {post.generated ? (
+          {generatedAt ? (
+            <span>
+              · <LocalTime iso={generatedAt} postDate={post.date} />
+            </span>
+          ) : post.generated ? (
             <span>· {String(post.generated)}</span>
           ) : null}
         </div>
