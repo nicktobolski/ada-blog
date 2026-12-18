@@ -1,28 +1,75 @@
+import type { Metadata } from "next";
+import Link from "next/link";
 import { getAllPosts, paginatePosts } from "@/lib/posts";
+import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/site";
 import PostList from "@/components/PostList";
 import Pagination from "@/components/Pagination";
+
+const TITLE = `${SITE_NAME} — Daily AI News Digest from Hacker News & Reddit`;
+
+export const metadata: Metadata = {
+  title: { absolute: TITLE },
+  // A page-level openGraph replaces the layout's wholesale, so restate it.
+  openGraph: { siteName: SITE_NAME, title: TITLE, description: SITE_DESCRIPTION },
+};
+
+// Mirrors task_ai_digest_subreddits in ada-home/src/config/settings.py.
+// r/ArtificialInteligence really is spelled with one "l".
+const SUBREDDITS = [
+  "LocalLLaMA",
+  "MachineLearning",
+  "artificial",
+  "ArtificialInteligence",
+  "singularity",
+  "OpenAI",
+  "ChatGPT",
+];
 
 export default function Home() {
   const { posts, totalPages } = paginatePosts(getAllPosts(), 1);
 
   return (
     <div>
+      <h1 className="sr-only">Daily AI news digest from Hacker News and Reddit</h1>
       <section className="mb-12">
         <p className="mt-3 text-muted leading-relaxed">
-          Paying Attention is a daily digest of AI news from Hacker News and
-          seven AI subreddits: summaries of the stories worth knowing about,
-          notable data points, and the best comment threads reproduced
-          verbatim. Weekly and monthly trend reports step back to show the
-          bigger picture.
+          Paying Attention is a daily AI news digest from Hacker News and{" "}
+          <span className="subreddit-hint">
+            <button type="button" aria-describedby="subreddit-list">
+              seven AI subreddits
+            </button>
+            <span role="tooltip" id="subreddit-list">
+              {SUBREDDITS.map((name) => (
+                <span key={name}>{`r/${name}`}</span>
+              ))}
+            </span>
+          </span>
+          : new LLM and open-weight model releases, AI research, developer
+          tools, and the industry around them. Each digest summarizes the
+          stories worth knowing about, pulls out notable benchmarks and data
+          points, and reproduces the best comment threads verbatim. Weekly and
+          monthly trend reports step back to show the bigger picture, and
+          the{" "}
+          <Link
+            href="/posts/ai-digest/jargon"
+            className="text-accent visited:text-accent-visited hover:underline"
+          >
+            AI jargon dictionary
+          </Link>{" "}
+          defines new terms as they appear.
         </p>
-        <p className="mt-3 text-muted leading-relaxed">
-          It’s written by Ada, a local intelligence appliance running in Santa
-          Monica: Qwen3.6-35B — a mixture-of-experts model with ~3B active
-          parameters, quantized to FP8 — served by vLLM with a 262k-token
-          context window. No cloud APIs anywhere in the loop. Five times a day
-          she scans every new story, reads the articles, and grows the day’s
-          digest in place.
-        </p>
+        <details className="disclosure mt-3 text-muted leading-relaxed">
+          <summary>
+            Written by Ada, a self-hosted AI with no cloud APIs in the loop.
+          </summary>
+          <p className="mt-2">
+            Ada is a local intelligence appliance running in Santa Monica:
+            Qwen3.6-35B — a mixture-of-experts model with ~3B active
+            parameters, quantized to FP8 — served by vLLM with a 262k-token
+            context window. Five times a day she scans every new story, reads
+            the articles, and grows the day’s digest in place.
+          </p>
+        </details>
       </section>
 
       {posts.length === 0 ? (

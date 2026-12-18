@@ -123,7 +123,8 @@ body {
    square turned 90deg has the same bounding box, so the marker can never
    overhang the summary and get sliced off by details[open]'s overflow-x: clip.
    A rotated box overhangs by its half-diagonal and did exactly that. */
-.prose details summary::before {
+.prose details summary::before,
+details.disclosure > summary::before {
     content: "";
     display: inline-block;
     width: 0.62em;
@@ -135,12 +136,14 @@ body {
     rotate: 0deg;
 }
 
-.prose details[open] summary::before {
+.prose details[open] summary::before,
+details.disclosure[open] > summary::before {
     rotate: 90deg;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-    .prose details summary::before {
+    .prose details summary::before,
+    details.disclosure > summary::before {
         transition: rotate var(--details-ms, 220ms) var(--ease-details);
     }
 }
@@ -184,12 +187,14 @@ body {
    about the height change. */
 @supports (interpolate-size: allow-keywords) {
     @media (prefers-reduced-motion: no-preference) {
-        .prose details {
+        .prose details,
+        details.disclosure {
             /* Inherits; scoped to post content rather than set on :root. */
             interpolate-size: allow-keywords;
         }
 
-        .prose details::details-content {
+        .prose details::details-content,
+        details.disclosure::details-content {
             /* flow-root establishes a block formatting context, which keeps the
                child margins INSIDE the animated box. Without it, block-size is a
                definite length for the whole transition -- containing the margins
@@ -217,7 +222,8 @@ body {
             transition-behavior: allow-discrete;
         }
 
-        .prose details[open]::details-content {
+        .prose details[open]::details-content,
+        details.disclosure[open]::details-content {
             block-size: auto;
             opacity: 1;
             /* Expanding, the fade finishes ahead of the height so the content is
@@ -238,5 +244,133 @@ body {
         .prose details:has(+ hr) > :last-child > :last-child {
             margin-bottom: 0;
         }
+    }
+}
+
+/* Homepage "Written by Ada" disclosure. Shares the chevron and the height
+   glide with the post sections above, but none of their bold/sticky summary
+   styling -- here the summary reads as a sentence of the intro. */
+details.disclosure > summary {
+    display: block;
+    width: fit-content;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.15s;
+}
+
+details.disclosure > summary::-webkit-details-marker {
+    display: none;
+}
+
+details.disclosure > summary:hover,
+details.disclosure[open] > summary {
+    color: var(--foreground);
+}
+
+/* "seven AI subreddits" on the homepage: a dashed help-cursor term that lists
+   them on hover, keyboard focus, or tap. The list is real text in the page
+   (not a title attribute), so it is indexed and read via aria-describedby. */
+.subreddit-hint {
+    position: relative;
+    display: inline-block;
+}
+
+.subreddit-hint > button {
+    cursor: help;
+    text-decoration-line: underline;
+    text-decoration-style: dashed;
+    text-decoration-thickness: 1px;
+    text-decoration-color: color-mix(in oklab, currentColor 60%, transparent);
+    text-underline-offset: 3px;
+    transition: color 0.15s;
+}
+
+.subreddit-hint:hover > button,
+.subreddit-hint:focus-within > button {
+    color: var(--foreground);
+}
+
+.subreddit-hint > button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+.subreddit-hint > [role="tooltip"] {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    z-index: 10;
+    display: block;
+    width: max-content;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--foreground);
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 0.375rem;
+    box-shadow: 0 4px 16px rgb(0 0 0 / 0.08);
+    visibility: hidden;
+    opacity: 0;
+    transform-origin: top left;
+    transition:
+        opacity 100ms ease-out,
+        visibility 100ms;
+}
+
+.subreddit-hint > [role="tooltip"] > span {
+    display: block;
+}
+
+/* Bridges the gap above the tooltip so the pointer can travel onto it without
+   the hover dropping. Hidden along with the tooltip, so it only catches the
+   pointer while open. */
+.subreddit-hint > [role="tooltip"]::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    height: 8px;
+}
+
+.subreddit-hint:hover > [role="tooltip"],
+.subreddit-hint:focus-within > [role="tooltip"] {
+    visibility: visible;
+    opacity: 1;
+    transition-duration: 150ms;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .subreddit-hint > [role="tooltip"] {
+        scale: 0.97;
+        translate: 0 -2px;
+        transition-property: opacity, visibility, scale, translate;
+    }
+
+    .subreddit-hint:hover > [role="tooltip"],
+    .subreddit-hint:focus-within > [role="tooltip"] {
+        scale: 1;
+        translate: 0 0;
+    }
+}
+
+/* On narrow screens the term can land near the right edge, where a
+   trigger-anchored list would run off-screen. Dropping the anchor leaves the
+   list at its static position: the start of the next line, flush with the
+   paragraph. */
+@media (max-width: 40rem) {
+    .subreddit-hint {
+        position: static;
+        /* inline, not inline-block: an inline-block would be the static
+           position's formatting context and pin the list to the term. */
+        display: inline;
+    }
+
+    .subreddit-hint > [role="tooltip"] {
+        top: auto;
+        left: auto;
+        margin-top: 6px;
     }
 }

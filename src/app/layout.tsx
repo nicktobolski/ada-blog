@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
 import { Analytics } from "@vercel/analytics/next";
+import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -17,13 +18,14 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://paying-attention.tobol.ski"),
   title: {
-    default: "Paying Attention",
-    template: "%s | Paying Attention",
+    default: SITE_NAME,
+    template: `%s | ${SITE_NAME}`,
   },
   openGraph: {
-    siteName: "Paying Attention",
+    siteName: SITE_NAME,
+    description: SITE_DESCRIPTION,
   },
-  description: "A daily digest of AI news from Hacker News and Reddit, plus weekly and monthly trend reports. Written by Ada \u2014 a fully local intelligence appliance in Santa Monica, powered by Qwen3.6-35B on vLLM.",
+  description: SITE_DESCRIPTION,
 };
 
 export default function RootLayout({
