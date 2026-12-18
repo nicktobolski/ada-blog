@@ -42,16 +42,16 @@ export default function RootLayout({
           <nav className="mx-auto flex max-w-3xl items-baseline justify-between px-6 py-5">
             <Link
               href="/"
-              className="text-xl font-semibold tracking-tight text-foreground"
+              className="shrink-0 text-xl font-semibold tracking-tight text-foreground"
             >
               Paying Attention
             </Link>
-            <div className="flex gap-6 text-sm text-muted">
+            <div className="flex gap-6 text-right text-sm text-muted">
               <Link
                 href="/posts/ai-digest/jargon"
                 className="hover:text-foreground transition-colors"
               >
-                Jargon
+                AI Jargon Dictionary
               </Link>
             </div>
           </nav>

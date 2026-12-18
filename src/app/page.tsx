@@ -35,16 +35,22 @@ export default function Home() {
         <p className="mt-3 text-muted leading-relaxed">
           Paying Attention is a daily AI news digest from Hacker News and{" "}
           <span className="subreddit-hint">
-            <button type="button" aria-describedby="subreddit-list">
-              seven AI subreddits
-            </button>
+            {/* Glue the colon to the term. Browsers allow a break right after
+                a button, and on narrow screens the list below opens a break
+                after itself, so either way the colon could start a line. */}
+            <span className="whitespace-nowrap">
+              <button type="button" aria-describedby="subreddit-list">
+                seven AI subreddits
+              </button>
+              :
+            </span>
             <span role="tooltip" id="subreddit-list">
               {SUBREDDITS.map((name) => (
                 <span key={name}>{`r/${name}`}</span>
               ))}
             </span>
-          </span>
-          : new LLM and open-weight model releases, AI research, developer
+          </span>{" "}
+          new LLM and open-weight model releases, AI research, developer
           tools, and the industry around them. Each digest summarizes the
           stories worth knowing about, pulls out notable benchmarks and data
           points, and reproduces the best comment threads verbatim. Weekly and
@@ -54,16 +60,17 @@ export default function Home() {
             href="/posts/ai-digest/jargon"
             className="text-accent visited:text-accent-visited hover:underline"
           >
-            AI jargon dictionary
+            AI Jargon Dictionary
           </Link>{" "}
           defines new terms as they appear.
         </p>
         <details className="disclosure mt-3 text-muted leading-relaxed">
           <summary>
-            Written by Ada, a self-hosted AI with no cloud APIs in the loop.
+            Written by Ada, a self-hosted AI in Santa Monica with no cloud APIs in
+            the loop.
           </summary>
           <p className="mt-2">
-            Ada is a local intelligence appliance running in Santa Monica:
+            Ada is a local intelligence appliance:
             Qwen3.6-35B — a mixture-of-experts model with ~3B active
             parameters, quantized to FP8 — served by vLLM with a 262k-token
             context window. Five times a day she scans every new story, reads
