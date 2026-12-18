@@ -262,6 +262,14 @@ details.disclosure > summary::-webkit-details-marker {
     display: none;
 }
 
+/* The label flips to "Show less" while open. Both are real text, so the
+   hidden one is display: none and drops out of the accessibility tree; screen
+   readers also announce the expanded/collapsed state themselves. */
+details.disclosure[open] > summary .when-closed,
+details.disclosure:not([open]) > summary .when-open {
+    display: none;
+}
+
 details.disclosure > summary:hover,
 details.disclosure[open] > summary {
     color: var(--foreground);

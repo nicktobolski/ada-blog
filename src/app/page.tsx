@@ -66,15 +66,16 @@ export default function Home() {
         </p>
         <details className="disclosure mt-3 text-muted leading-relaxed">
           <summary>
-            Written by Ada, a self-hosted AI in Santa Monica with no cloud APIs in
-            the loop.
+            <span className="when-closed">Show more</span>
+            <span className="when-open">Show less</span>
           </summary>
           <p className="mt-2">
-            Ada is a local intelligence appliance:
+            It’s written by Ada, a self-hosted AI running in Santa Monica:
             Qwen3.6-35B — a mixture-of-experts model with ~3B active
             parameters, quantized to FP8 — served by vLLM with a 262k-token
-            context window. Five times a day she scans every new story, reads
-            the articles, and grows the day’s digest in place.
+            context window. No cloud APIs anywhere in the loop. Five times a
+            day she scans every new story, reads the articles, and grows the
+            day’s digest in place.
           </p>
         </details>
       </section>
