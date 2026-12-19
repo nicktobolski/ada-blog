@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Paying Attention: a 4x4 causal attention mask. Lower triangle only;
+       opacity is the attention weight: a strong diagonal (each token attends
+       to itself) and a heavy first column (the attention sink on token 0).
+       Dark mode uses the lighter site accent and raises the faint tiers so
+       they don't sink into a dark tab bar. -->
+  <style>
+    rect { fill: #2563eb; }
+    .s { fill-opacity: 1; }
+    .m { fill-opacity: 0.7; }
+    .w { fill-opacity: 0.5; }
+    .f { fill-opacity: 0.38; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #60a5fa; }
+      .m { fill-opacity: 0.75; }
+      .w { fill-opacity: 0.58; }
+      .f { fill-opacity: 0.48; }
+    }
+  </style>
+  <rect class="s" x="0" y="0" width="6.5" height="6.5" rx="1.25"/>
+  <rect class="m" x="0" y="8.5" width="6.5" height="6.5" rx="1.25"/>
+  <rect class="s" x="8.5" y="8.5" width="6.5" height="6.5" rx="1.25"/>
+  <rect class="s" x="0" y="17" width="6.5" height="6.5" rx="1.25"/>
+  <rect class="f" x="8.5" y="17" width="6.5" height="6.5" rx="1.25"/>
+  <rect class="s" x="17" y="17" width="6.5" height="6.5" rx="1.25"/>
+  <rect class="s" x="0" y="25.5" width="6.5" height="6.5" rx="1.25"/>
+  <rect class="w" x="8.5" y="25.5" width="6.5" height="6.5" rx="1.25"/>
+  <rect class="m" x="17" y="25.5" width="6.5" height="6.5" rx="1.25"/>
+  <rect class="s" x="25.5" y="25.5" width="6.5" height="6.5" rx="1.25"/>
+</svg>
