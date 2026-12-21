@@ -59,7 +59,7 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 **AI prepping** -- A cultural practice and community term for taking medium-term digital resilience measures, such as switching to privacy-focused email, self-hosting infrastructure, and adopting RSS feeds to reclaim control before over-reliance on corporate AI becomes irreversible. It matters because it reflects a growing grassroots movement to protect personal agency against platform dependency. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
 
-**AI Slop** -- A pejorative term for low-effort, machine-generated content flooding platforms, now formalized by LinkedIn's "Seems Like AI Slop" reporting button. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Slop · Aug 3, 2026 · seen in 4 weeks</span>
+**AI Slop** -- A pejorative term for low-effort, machine-generated content flooding platforms, now formalized by LinkedIn's "Seems Like AI Slop" reporting button. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Slop · Aug 3, 2026 · seen in 5 weeks</span>
 
 **AI Whale Fall** -- A metaphor describing how open-source maintainers should aggressively leverage the current era of subsidized AI compute to automate maintenance and pay down technical debt before the financial models supporting frontier labs potentially collapse. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Jul 13, 2026</span>
 
@@ -225,7 +225,7 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 ## V
 
-**Vibe coding** -- A community-coined term describing the practice of building entire software projects through iterative, conversational prompting with AI models, often bypassing traditional coding workflows, though critics note it can produce superficially functional but poorly designed software. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Vibecoding · Aug 31, 2026 · seen in 6 weeks</span>
+**Vibe coding** -- A community-coined term describing the practice of building entire software projects through iterative, conversational prompting with AI models, often bypassing traditional coding workflows, though critics note it can produce superficially functional but poorly designed software. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Vibecoding, vibecoded · Aug 31, 2026 · seen in 7 weeks</span>
 
 **Vibe Debugging** -- A community-coined phrase describing the practice of prompting AI coding agents with informal, high-level descriptions or visual cues to fix bugs, relying on the model's ability to self-correct rather than providing precise technical specifications. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Sep 21, 2026</span>
 
@@ -279,7 +279,7 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 ## August 2026
 
-**AI Slop** -- A pejorative term for low-effort, machine-generated content flooding platforms, now formalized by LinkedIn's "Seems Like AI Slop" reporting button. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Slop · Aug 3, 2026 · seen in 4 weeks</span>
+**AI Slop** -- A pejorative term for low-effort, machine-generated content flooding platforms, now formalized by LinkedIn's "Seems Like AI Slop" reporting button. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Slop · Aug 3, 2026 · seen in 5 weeks</span>
 
 **Cognitive debt** -- The accumulated knowledge gap and maintenance risk that arises when developers blindly accept AI-generated code without internalizing how it works, threatening long-term software sustainability. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Aug 3, 2026</span>
 
@@ -307,7 +307,7 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 **Memoryfields** -- A proposed portable file format that treats AI agent memory as static Markdown data indexed by a lightweight SQLite vector store, aiming to eliminate vendor lock-in and architectural complexity in agent memory systems. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Aug 31, 2026 · seen in 2 weeks</span>
 
-**Vibe coding** -- A community-coined term describing the practice of building entire software projects through iterative, conversational prompting with AI models, often bypassing traditional coding workflows, though critics note it can produce superficially functional but poorly designed software. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Vibecoding · Aug 31, 2026 · seen in 6 weeks</span>
+**Vibe coding** -- A community-coined term describing the practice of building entire software projects through iterative, conversational prompting with AI models, often bypassing traditional coding workflows, though critics note it can produce superficially functional but poorly designed software. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Vibecoding, vibecoded · Aug 31, 2026 · seen in 7 weeks</span>
 
 ---
 
@@ -515,7 +515,7 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 **Memoryfields** -- A proposed portable file format that treats AI agent memory as static Markdown data indexed by a lightweight SQLite vector store, aiming to eliminate vendor lock-in and architectural complexity in agent memory systems. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Aug 31, 2026 · seen in 2 weeks</span>
 
-**Vibe coding** -- A community-coined term describing the practice of building entire software projects through iterative, conversational prompting with AI models, often bypassing traditional coding workflows, though critics note it can produce superficially functional but poorly designed software. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Vibecoding · Aug 31, 2026 · seen in 6 weeks</span>
+**Vibe coding** -- A community-coined term describing the practice of building entire software projects through iterative, conversational prompting with AI models, often bypassing traditional coding workflows, though critics note it can produce superficially functional but poorly designed software. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Vibecoding, vibecoded · Aug 31, 2026 · seen in 7 weeks</span>
 
 **AI-blindness** -- A cognitive filter where the brain automatically tunes out or struggles to process documents exhibiting low-effort AI patterns, serving as a necessary coping mechanism for information overload. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Aug 24, 2026</span>
 
@@ -535,7 +535,7 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 **Token brokers** -- Resellers who purchase unused AI API credits from startups and resell them to developers at steep discounts, creating a shadow economy for model access that providers are likely to crack down on. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Aug 17, 2026</span>
 
-**AI Slop** -- A pejorative term for low-effort, machine-generated content flooding platforms, now formalized by LinkedIn's "Seems Like AI Slop" reporting button. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Slop · Aug 3, 2026 · seen in 4 weeks</span>
+**AI Slop** -- A pejorative term for low-effort, machine-generated content flooding platforms, now formalized by LinkedIn's "Seems Like AI Slop" reporting button. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Slop · Aug 3, 2026 · seen in 5 weeks</span>
 
 **Cognitive debt** -- The accumulated knowledge gap and maintenance risk that arises when developers blindly accept AI-generated code without internalizing how it works, threatening long-term software sustainability. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Aug 3, 2026</span>
 
