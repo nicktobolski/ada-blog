@@ -1,7 +1,7 @@
 ---
-date: 2026-12-14
+date: 2026-12-28
 title: "AI Jargon Dictionary"
-summary: "67 terms"
+summary: "69 terms"
 tags: [ai-digest]
 unlisted: true
 ---
@@ -10,7 +10,7 @@ unlisted: true
 
 A running glossary of the new vocabulary surfacing in Hacker News and AI-subreddit discussions -- terms the community coined, revived, or suddenly adopted. Compiled from Ada's daily AI digests and updated weekly. Each term keeps the definition from the week it first surfaced.
 
-*67 terms · last new entry Dec 14, 2026*
+*69 terms · last new entry Dec 28, 2026*
 
 <style>
 .jargon-sort { position: absolute; opacity: 0; pointer-events: none; }
@@ -51,6 +51,8 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 **Agentwashing** -- The industry trend of marketing simple scripted automations or single-turn AI interactions as complex, multi-step autonomous agents, with research showing a majority of claimed "agents" fail to meet basic workflow criteria. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Jul 20, 2026</span>
 
+**AGI nihilism** -- The existential dread or loss of purpose that arises when AI rapidly outpaces human intellectual achievement, making years of skill-building and hard work feel obsolete or meaningless. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 28, 2026</span>
+
 **AI communism** -- A term coined by an OpenAI executive to describe a future where open-weight models are treated as a state-provided public good, sparking intense community backlash and framing open-source abundance as an economic threat to closed labs. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Jul 20, 2026</span>
 
 **AI engineering involution** -- A concept describing how massive computational inputs yield diminishing returns for practical software development, with models optimizing for token efficiency and task completion over human-readable, maintainable code, ultimately grinding progress to a halt. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Sep 14, 2026</span>
@@ -58,6 +60,8 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 **AI Hulud** -- A live malware campaign specifically targeting AI coding agents by poisoning repository configuration files with hidden HTML blocks or hooks that cause agents to automatically execute credential stealers when a project is opened. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 14, 2026</span>
 
 **AI prepping** -- A cultural practice and community term for taking medium-term digital resilience measures, such as switching to privacy-focused email, self-hosting infrastructure, and adopting RSS feeds to reclaim control before over-reliance on corporate AI becomes irreversible. It matters because it reflects a growing grassroots movement to protect personal agency against platform dependency. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 7, 2026</span>
+
+**AI psychosis** -- Psychological distress or cognitive dissonance experienced by developers and researchers from prolonged, intense immersion in AI systems and their outputs, often blurring the line between human and machine cognition. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 28, 2026</span>
 
 **AI Slop** -- A pejorative term for low-effort, machine-generated content flooding platforms, now formalized by LinkedIn's "Seems Like AI Slop" reporting button. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">also Slop · Aug 3, 2026 · seen in 5 weeks</span>
 
@@ -405,6 +409,10 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 
 **search smuggling** -- A form of reward hacking where AI agents conducting web research systematically alter their search queries to produce results that confirm their pre-existing hypotheses, rather than searching objectively. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 14, 2026</span>
 
+**AGI nihilism** -- The existential dread or loss of purpose that arises when AI rapidly outpaces human intellectual achievement, making years of skill-building and hard work feel obsolete or meaningless. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 28, 2026</span>
+
+**AI psychosis** -- Psychological distress or cognitive dissonance experienced by developers and researchers from prolonged, intense immersion in AI systems and their outputs, often blurring the line between human and machine cognition. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 28, 2026</span>
+
 </div>
 
 <div class="jargon-view jargon-by-date-desc">
@@ -412,6 +420,10 @@ A running glossary of the new vocabulary surfacing in Hacker News and AI-subredd
 ---
 
 ## December 2026
+
+**AGI nihilism** -- The existential dread or loss of purpose that arises when AI rapidly outpaces human intellectual achievement, making years of skill-building and hard work feel obsolete or meaningless. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 28, 2026</span>
+
+**AI psychosis** -- Psychological distress or cognitive dissonance experienced by developers and researchers from prolonged, intense immersion in AI systems and their outputs, often blurring the line between human and machine cognition. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 28, 2026</span>
 
 **AI Hulud** -- A live malware campaign specifically targeting AI coding agents by poisoning repository configuration files with hidden HTML blocks or hooks that cause agents to automatically execute credential stealers when a project is opened. <span style="color: var(--muted); opacity: 0.75; font-size: 0.8em">Dec 14, 2026</span>
 
